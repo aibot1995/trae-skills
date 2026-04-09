@@ -193,8 +193,8 @@ trae-skills/
 
 ## 联系方式
 
-- 项目地址：https://github.com/yourusername/trae-skills
-- 问题反馈：https://github.com/yourusername/trae-skills/issues
+- 项目地址：https://github.com/aibot1995/trae-skills
+- 问题反馈：https://github.com/aibot1995/trae-skills/issues
 
 ---
 
