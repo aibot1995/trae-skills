@@ -1,0 +1,57 @@
+{
+  "skill": {
+    "name": "autoglm-browser-agent",
+    "command": "/autoglm-browser-agent",
+    "category": "ai-agents",
+    "description": "智能浏览器自动化代理，可执行任何需要浏览器的任务，包括网页操作、数据采集、社交媒体互动等",
+    "features": [
+      "打开网页和搜索信息",
+      "浏览社交媒体（微博/小红书/知乎/抖音/B站）",
+      "点赞/评论/转发/收藏",
+      "发帖/发消息",
+      "登录网站和填写表单",
+      "截图和采集网页内容",
+      "在线购物比价",
+      "查看新闻资讯",
+      "操作在线文档（飞书文档/腾讯文档等）"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (browse, search, interact, login)"
+      },
+      "url": {
+        "type": "string",
+        "description": "目标网址"
+      },
+      "task": {
+        "type": "string",
+        "description": "具体任务描述"
+      },
+      "credentials": {
+        "type": "object",
+        "description": "登录凭证（如需）"
+      }
+    },
+    "usage_examples": [
+      "打开网页并搜索信息",
+      "在社交媒体上发布内容",
+      "登录网站并填写表单",
+      "采集网页数据"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/autoglm-browser-agent",
+      "method": "POST"
+    },
+    "requirements": [
+      "目标网址",
+      "清晰的任务描述",
+      "登录凭证（如需）"
+    ],
+    "output": {
+      "type": "browser_result",
+      "format": "JSON/Screenshot/Text"
+    }
+  }
+}

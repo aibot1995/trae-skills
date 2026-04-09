@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-vc",
+    "command": "/lark-vc",
+    "category": "lark-suite",
+    "description": "飞书视频会议：查询会议记录、获取会议纪要产物（总结、待办、章节、逐字稿）",
+    "features": [
+      "查询已经结束的会议记录",
+      "获取会议纪要产物",
+      "检索会议总结和待办",
+      "提取会议章节和逐字稿",
+      "通过关键词搜索会议记录"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (search, get, list)"
+      },
+      "meeting_id": {
+        "type": "string",
+        "description": "会议 ID"
+      },
+      "query": {
+        "type": "string",
+        "description": "搜索关键词"
+      },
+      "time_range": {
+        "type": "object",
+        "description": "时间范围"
+      }
+    },
+    "usage_examples": [
+      "查询昨天的会议记录",
+      "获取会议纪要和待办",
+      "搜索包含特定关键词的会议",
+      "提取会议逐字稿"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-vc",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "会议记录访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "meeting",
+      "format": "JSON/Text"
+    }
+  }
+}

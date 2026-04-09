@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-im",
+    "command": "/lark-im",
+    "category": "lark-suite",
+    "description": "飞书即时通讯：收发消息和管理群聊，支持发送消息、搜索聊天记录、管理群成员、上传下载文件",
+    "features": [
+      "发送和回复消息",
+      "搜索聊天记录",
+      "管理群聊成员",
+      "上传下载图片和文件",
+      "管理表情回复"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (send, search, manage, upload, download)"
+      },
+      "chat_id": {
+        "type": "string",
+        "description": "聊天或群聊 ID"
+      },
+      "message": {
+        "type": "string",
+        "description": "消息内容"
+      },
+      "file_path": {
+        "type": "string",
+        "description": "文件路径（用于上传/下载）"
+      }
+    },
+    "usage_examples": [
+      "发送消息到群聊",
+      "搜索聊天记录",
+      "管理群聊成员",
+      "上传文件到聊天"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-im",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "聊天操作权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "messages",
+      "format": "JSON/Text"
+    }
+  }
+}

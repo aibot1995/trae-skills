@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "clarify",
+    "command": "/clarify",
+    "category": "design-ux",
+    "description": "Improve unclear UX copy, error messages, microcopy, labels, and instructions to make interfaces easier to understand",
+    "features": [
+      "Enhances UX copy and microcopy",
+      "Improves error messages and feedback",
+      "Clarifies instructions and guidance",
+      "Optimizes labels and UI text",
+      "Ensures clear and consistent communication"
+    ],
+    "operational_parameters": {
+      "content_type": {
+        "type": "string",
+        "description": "Type of content to improve (error messages, labels, etc.)"
+      },
+      "tone": {
+        "type": "string",
+        "description": "Desired tone for the content"
+      },
+      "language": {
+        "type": "string",
+        "description": "Language for the content"
+      }
+    },
+    "usage_examples": [
+      "Improve error messages in a form",
+      "Clarify instructions in an onboarding flow",
+      "Optimize microcopy for a checkout process",
+      "Enhance labels and UI text in a dashboard"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/clarify",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing UX copy to improve",
+      "Context of the user interface"
+    ],
+    "output": {
+      "type": "content",
+      "format": "Text/JSON"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-doc",
+    "command": "/lark-doc",
+    "category": "lark-suite",
+    "description": "飞书云文档：创建和编辑飞书文档，支持从 Markdown 创建、获取内容、更新文档、上传下载图片和文件",
+    "features": [
+      "从 Markdown 创建飞书文档",
+      "获取文档内容和结构",
+      "更新文档（追加/覆盖/替换/插入/删除）",
+      "上传和下载文档中的图片和文件",
+      "搜索云空间文档"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (create, get, update, upload, search)"
+      },
+      "doc_id": {
+        "type": "string",
+        "description": "文档 ID"
+      },
+      "content": {
+        "type": "string",
+        "description": "文档内容"
+      },
+      "file_path": {
+        "type": "string",
+        "description": "文件路径（用于上传/下载）"
+      }
+    },
+    "usage_examples": [
+      "从 Markdown 创建飞书文档",
+      "获取现有文档的内容",
+      "更新文档内容",
+      "上传图片到文档"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-doc",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "文档操作权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "document",
+      "format": "JSON/Markdown"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "colorize",
+    "command": "/colorize",
+    "category": "design-ux",
+    "description": "Add strategic color to features that are too monochromatic or lack visual interest, making interfaces more engaging and expressive",
+    "features": [
+      "Creates balanced color palettes",
+      "Adds strategic color accents",
+      "Enhances visual hierarchy with color",
+      "Ensures color accessibility and contrast",
+      "Creates consistent color systems"
+    ],
+    "operational_parameters": {
+      "color_palette": {
+        "type": "object",
+        "description": "Define or analyze color palette"
+      },
+      "color_strategy": {
+        "type": "string",
+        "description": "Strategy for color application"
+      },
+      "accessibility_check": {
+        "type": "boolean",
+        "description": "Check color contrast for accessibility"
+      }
+    },
+    "usage_examples": [
+      "Add color to a monochromatic interface",
+      "Create a color palette for a new brand",
+      "Enhance visual hierarchy with strategic color use",
+      "Improve color accessibility in an existing design"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/colorize",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing design or component",
+      "Brand guidelines (if applicable)"
+    ],
+    "output": {
+      "type": "design",
+      "format": "CSS/Design tokens"
+    }
+  }
+}

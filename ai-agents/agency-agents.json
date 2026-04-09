@@ -1,0 +1,50 @@
+{
+  "skill": {
+    "name": "agency-agents",
+    "command": "/agency-agents",
+    "category": "ai-agents",
+    "description": "Professional AI agent collection with 61 specialized agents across engineering, design, marketing, product, testing, and support domains",
+    "features": [
+      "61 specialized AI agents across multiple domains",
+      "Engineering and development agents",
+      "Design and creative agents",
+      "Marketing and sales agents",
+      "Product management agents",
+      "Testing and QA agents",
+      "Support and customer service agents"
+    ],
+    "operational_parameters": {
+      "agent_type": {
+        "type": "string",
+        "description": "Type of agent to use"
+      },
+      "task": {
+        "type": "string",
+        "description": "Task for the agent to perform"
+      },
+      "domain": {
+        "type": "string",
+        "description": "Domain expertise required"
+      }
+    },
+    "usage_examples": [
+      "Use an engineering agent for code review",
+      "Use a design agent for UI feedback",
+      "Use a marketing agent for content creation",
+      "Use a product agent for roadmap planning"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/agency-agents",
+      "method": "POST"
+    },
+    "requirements": [
+      "Clear task description",
+      "Domain context"
+    ],
+    "output": {
+      "type": "agent_output",
+      "format": "JSON/Text"
+    }
+  }
+}

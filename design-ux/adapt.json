@@ -1,0 +1,47 @@
+{
+  "skill": {
+    "name": "adapt",
+    "command": "/adapt",
+    "category": "design-ux",
+    "description": "Responsive design adaptation across different screen sizes, devices, contexts, and platforms",
+    "features": [
+      "Implements breakpoints for different device sizes",
+      "Creates fluid layouts that respond to viewport changes",
+      "Optimizes touch targets for mobile devices",
+      "Adjusts typography and spacing for different screen sizes",
+      "Ensures cross-device compatibility"
+    ],
+    "operational_parameters": {
+      "breakpoints": {
+        "type": "object",
+        "description": "Define responsive breakpoints for different device sizes"
+      },
+      "fluid_layout": {
+        "type": "boolean",
+        "description": "Enable fluid layout system"
+      },
+      "touch_targets": {
+        "type": "boolean",
+        "description": "Optimize touch targets for mobile"
+      }
+    },
+    "usage_examples": [
+      "Adapt a desktop layout to mobile",
+      "Create responsive breakpoints for tablet devices",
+      "Optimize touch targets in a mobile app"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/adapt",
+      "method": "POST"
+    },
+    "requirements": [
+      "Design system or component library",
+      "Viewport meta tag configuration"
+    ],
+    "output": {
+      "type": "code",
+      "format": "CSS/HTML/JS"
+    }
+  }
+}

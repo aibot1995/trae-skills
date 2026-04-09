@@ -1,0 +1,52 @@
+{
+  "skill": {
+    "name": "skill-creator",
+    "command": "/skill-creator",
+    "category": "other-tools",
+    "description": "MANDATORY tool for creating SKILLs - MUST be invoked IMMEDIATELY when user wants to create/add any skill",
+    "features": [
+      "Creates custom skills for Trae IDE",
+      "Encapsulates API operations into reusable skills",
+      "Orchestrates multi-step workflows",
+      "Configures skill parameters and schema",
+      "Publishes and tests custom skills"
+    ],
+    "operational_parameters": {
+      "skill_name": {
+        "type": "string",
+        "description": "Skill name"
+      },
+      "description": {
+        "type": "string",
+        "description": "Skill description"
+      },
+      "operations": {
+        "type": "array",
+        "description": "API operations to encapsulate"
+      },
+      "parameters": {
+        "type": "object",
+        "description": "Skill parameters schema"
+      }
+    },
+    "usage_examples": [
+      "Create a custom skill for API integration",
+      "Build a workflow skill for multi-step processes",
+      "Configure parameters for a new skill",
+      "Test and publish a custom skill"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/skill-creator",
+      "method": "POST"
+    },
+    "requirements": [
+      "Skill name and description",
+      "API operations or workflow steps"
+    ],
+    "output": {
+      "type": "skill",
+      "format": "JSON/Skill definition"
+    }
+  }
+}

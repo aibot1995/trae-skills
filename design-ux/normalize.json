@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "normalize",
+    "command": "/normalize",
+    "category": "design-ux",
+    "description": "Audits and realigns UI to match design system standards, spacing, tokens, and patterns for consistency",
+    "features": [
+      "Audits UI against design system standards",
+      "Realigns spacing and layout to design tokens",
+      "Ensures consistent use of design patterns",
+      "Fixes design drift and inconsistencies",
+      "Promotes design system adherence"
+    ],
+    "operational_parameters": {
+      "design_system": {
+        "type": "object",
+        "description": "Design system configuration and tokens"
+      },
+      "audit_scope": {
+        "type": "array",
+        "description": "Elements to audit (spacing, typography, etc.)"
+      },
+      "fix_automatically": {
+        "type": "boolean",
+        "description": "Automatically fix identified issues"
+      }
+    },
+    "usage_examples": [
+      "Align a component to design system standards",
+      "Fix spacing inconsistencies in a layout",
+      "Ensure typography follows design tokens",
+      "Audit a page for design system adherence"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/normalize",
+      "method": "POST"
+    },
+    "requirements": [
+      "Design system documentation or tokens",
+      "UI to audit and normalize"
+    ],
+    "output": {
+      "type": "code",
+      "format": "CSS/HTML/JSON report"
+    }
+  }
+}

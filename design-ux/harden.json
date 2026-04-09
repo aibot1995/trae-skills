@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "harden",
+    "command": "/harden",
+    "category": "design-ux",
+    "description": "Improve interface resilience through better error handling, i18n support, text overflow handling, and edge case management",
+    "features": [
+      "Enhances error handling and error states",
+      "Adds internationalization (i18n) support",
+      "Improves text overflow and truncation",
+      "Handles edge cases and boundary conditions",
+      "Makes interfaces more robust and production-ready"
+    ],
+    "operational_parameters": {
+      "harden_areas": {
+        "type": "array",
+        "description": "Areas to harden (error handling, i18n, etc.)"
+      },
+      "locales": {
+        "type": "array",
+        "description": "Languages for i18n support"
+      },
+      "edge_cases": {
+        "type": "array",
+        "description": "Specific edge cases to handle"
+      }
+    },
+    "usage_examples": [
+      "Add error handling to a form",
+      "Implement i18n support for a multi-language app",
+      "Fix text overflow issues in a dashboard",
+      "Handle edge cases in a complex form"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/harden",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing interface to harden",
+      "Understanding of user scenarios and edge cases"
+    ],
+    "output": {
+      "type": "code",
+      "format": "HTML/CSS/JS"
+    }
+  }
+}

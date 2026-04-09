@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "teach-impeccable",
+    "command": "/teach-impeccable",
+    "category": "design-ux",
+    "description": "One-time setup that gathers design context for your project and saves it to your AI config file for persistent design guidelines",
+    "features": [
+      "Gathers project design context",
+      "Creates persistent design guidelines",
+      "Saves design system configuration",
+      "Establishes consistent design standards",
+      "Provides a foundation for future design work"
+    ],
+    "operational_parameters": {
+      "design_context": {
+        "type": "object",
+        "description": "Design context and guidelines"
+      },
+      "project_type": {
+        "type": "string",
+        "description": "Type of project (web, mobile, etc.)"
+      },
+      "save_location": {
+        "type": "string",
+        "description": "Where to save the configuration"
+      }
+    },
+    "usage_examples": [
+      "Set up design context for a new project",
+      "Establish design guidelines for a team",
+      "Create persistent design system configuration",
+      "Save brand guidelines for future use"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/teach-impeccable",
+      "method": "POST"
+    },
+    "requirements": [
+      "Design system documentation",
+      "Project context and requirements"
+    ],
+    "output": {
+      "type": "configuration",
+      "format": "JSON/Config file"
+    }
+  }
+}

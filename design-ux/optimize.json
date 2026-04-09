@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "optimize",
+    "command": "/optimize",
+    "category": "design-ux",
+    "description": "Diagnoses and fixes UI performance across loading speed, rendering, animations, images, and bundle size",
+    "features": [
+      "Analyzes UI performance metrics",
+      "Optimizes loading speed and time to interactive",
+      "Improves rendering performance",
+      "Optimizes animations for 60fps",
+      "Reduces bundle size and improves asset loading"
+    ],
+    "operational_parameters": {
+      "optimization_areas": {
+        "type": "array",
+        "description": "Areas to optimize (loading, rendering, etc.)"
+      },
+      "performance_budget": {
+        "type": "object",
+        "description": "Performance budget targets"
+      },
+      "measurement_tools": {
+        "type": "array",
+        "description": "Tools to use for performance measurement"
+      }
+    },
+    "usage_examples": [
+      "Optimize loading speed for a landing page",
+      "Improve rendering performance for a dashboard",
+      "Optimize animations for a mobile app",
+      "Reduce bundle size for a web application"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/optimize",
+      "method": "POST"
+    },
+    "requirements": [
+      "Web application or website to optimize",
+      "Performance measurement tools access"
+    ],
+    "output": {
+      "type": "report",
+      "format": "JSON/HTML/CSS/JS"
+    }
+  }
+}

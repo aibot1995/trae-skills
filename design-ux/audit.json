@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "audit",
+    "command": "/audit",
+    "category": "design-ux",
+    "description": "Run technical quality checks across accessibility, performance, theming, responsive design, and anti-patterns with a scored report",
+    "features": [
+      "Performs accessibility audits (WCAG compliance)",
+      "Analyzes performance metrics and bottlenecks",
+      "Reviews responsive design implementation",
+      "Identifies design anti-patterns",
+      "Generates detailed scored reports with actionable recommendations"
+    ],
+    "operational_parameters": {
+      "audit_types": {
+        "type": "array",
+        "description": "Types of audits to perform (accessibility, performance, etc.)"
+      },
+      "severity_level": {
+        "type": "string",
+        "description": "Minimum severity level to report (P0-P3)"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "Format for the audit report"
+      }
+    },
+    "usage_examples": [
+      "Run accessibility audit on a web application",
+      "Analyze performance of a landing page",
+      "Review responsive design implementation",
+      "Identify design anti-patterns in a component library"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/audit",
+      "method": "POST"
+    },
+    "requirements": [
+      "Web application or website URL",
+      "Access to the codebase for detailed analysis"
+    ],
+    "output": {
+      "type": "report",
+      "format": "JSON/HTML"
+    }
+  }
+}

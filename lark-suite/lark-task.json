@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-task",
+    "command": "/lark-task",
+    "category": "lark-suite",
+    "description": "飞书任务：管理任务和清单，支持创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单",
+    "features": [
+      "创建待办任务",
+      "查看和更新任务状态",
+      "拆分子任务",
+      "组织任务清单",
+      "分配协作成员"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (create, get, update, list)"
+      },
+      "task_id": {
+        "type": "string",
+        "description": "任务 ID"
+      },
+      "task_details": {
+        "type": "object",
+        "description": "任务详情"
+      },
+      "list_id": {
+        "type": "string",
+        "description": "任务清单 ID"
+      }
+    },
+    "usage_examples": [
+      "创建新的待办任务",
+      "更新任务状态",
+      "查看任务清单",
+      "分配任务给团队成员"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-task",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "任务访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "tasks",
+      "format": "JSON"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "skill": {
+    "name": "lark-contact",
+    "command": "/lark-contact",
+    "category": "lark-suite",
+    "description": "飞书通讯录：查询组织架构、人员信息和搜索员工，支持获取用户详细信息和按关键词搜索",
+    "features": [
+      "查询组织架构和部门结构",
+      "获取人员详细信息",
+      "通过关键词搜索员工",
+      "获取当前用户信息",
+      "查询部门成员"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (get, search, list)"
+      },
+      "query": {
+        "type": "string",
+        "description": "搜索关键词或用户 ID"
+      },
+      "department_id": {
+        "type": "string",
+        "description": "部门 ID"
+      }
+    },
+    "usage_examples": [
+      "搜索员工信息",
+      "获取部门成员列表",
+      "查询组织架构",
+      "获取用户详细信息"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-contact",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "通讯录访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "contacts",
+      "format": "JSON"
+    }
+  }
+}

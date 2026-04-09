@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "ima-note",
+    "command": "/ima-note",
+    "category": "notes-docs",
+    "description": "IMA 个人笔记服务 API skill for managing user's IMA notes with search, browsing, and content management",
+    "features": [
+      "Searches notes by keywords",
+      "Browses notebooks and note collections",
+      "Retrieves note content and metadata",
+      "Creates new notes with rich content",
+      "Appends content to existing notes"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "Action to perform (search, get, create, append)"
+      },
+      "query": {
+        "type": "string",
+        "description": "Search query or note identifier"
+      },
+      "content": {
+        "type": "string",
+        "description": "Content for creating or appending"
+      }
+    },
+    "usage_examples": [
+      "Search for notes about 'project planning'",
+      "Get content of a specific note",
+      "Create a new note with meeting notes",
+      "Append updates to an existing note"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/ima-note",
+      "method": "POST"
+    },
+    "requirements": [
+      "IMA note service account",
+      "Note content or search criteria"
+    ],
+    "output": {
+      "type": "notes",
+      "format": "JSON/Text"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "critique",
+    "command": "/critique",
+    "category": "design-ux",
+    "description": "Evaluate design from a UX perspective, assessing visual hierarchy, information architecture, emotional resonance, cognitive load, and overall quality",
+    "features": [
+      "Evaluates visual hierarchy and composition",
+      "Assesses information architecture and navigation",
+      "Analyzes emotional resonance and user experience",
+      "Identifies cognitive load and usability issues",
+      "Provides quantitative scoring and actionable feedback"
+    ],
+    "operational_parameters": {
+      "evaluation_criteria": {
+        "type": "array",
+        "description": "Specific criteria to evaluate"
+      },
+      "personas": {
+        "type": "array",
+        "description": "User personas to evaluate against"
+      },
+      "scoring_system": {
+        "type": "object",
+        "description": "Scoring system parameters"
+      }
+    },
+    "usage_examples": [
+      "Critique a new landing page design",
+      "Evaluate a mobile app's user experience",
+      "Assess information architecture of a website",
+      "Review a dashboard's visual hierarchy"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/critique",
+      "method": "POST"
+    },
+    "requirements": [
+      "Design to evaluate (mockups, prototypes, live site)",
+      "Context and goals of the design"
+    ],
+    "output": {
+      "type": "report",
+      "format": "JSON/HTML"
+    }
+  }
+}

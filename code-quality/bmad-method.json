@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "bmad-method",
+    "command": "/bmad-method",
+    "category": "code-quality",
+    "description": "BMAD Method: Comprehensive code quality framework covering Bug check, UI/UX optimization, Architecture/Development, and Testing",
+    "features": [
+      "Bug detection and analysis",
+      "UI/UX optimization recommendations",
+      "Architecture and development best practices",
+      "Testing strategies (performance, security, functionality)",
+      "Comprehensive code quality assessment"
+    ],
+    "operational_parameters": {
+      "analysis_type": {
+        "type": "array",
+        "description": "Types of analysis to perform (bug, uiux, architecture, testing)"
+      },
+      "target_files": {
+        "type": "array",
+        "description": "Files or directories to analyze"
+      },
+      "severity_level": {
+        "type": "string",
+        "description": "Minimum severity level to report"
+      }
+    },
+    "usage_examples": [
+      "Run comprehensive code quality analysis",
+      "Check for bugs and vulnerabilities",
+      "Get UI/UX optimization recommendations",
+      "Assess architecture and development practices"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/bmad-method",
+      "method": "POST"
+    },
+    "requirements": [
+      "Codebase access",
+      "Project context"
+    ],
+    "output": {
+      "type": "report",
+      "format": "JSON/HTML"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "skill": {
+    "name": "browser-use",
+    "command": "/browser-use",
+    "category": "ai-agents",
+    "description": "AI-powered browser automation via browser-use CLI for navigating websites, clicking elements, filling forms, taking screenshots, and extracting data",
+    "features": [
+      "Navigate websites and web applications",
+      "Click elements and interact with pages",
+      "Fill forms and submit data",
+      "Take screenshots and annotate them",
+      "Extract data from web pages",
+      "Automate web workflows",
+      "Test website functionality"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (navigate, click, fill, screenshot, extract)"
+      },
+      "url": {
+        "type": "string",
+        "description": "目标网址"
+      },
+      "selectors": {
+        "type": "object",
+        "description": "元素选择器"
+      },
+      "data": {
+        "type": "object",
+        "description": "表单数据"
+      }
+    },
+    "usage_examples": [
+      "Navigate to a website and take a screenshot",
+      "Fill a form and submit it",
+      "Extract data from a webpage",
+      "Automate a web workflow"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/browser-use",
+      "method": "POST"
+    },
+    "requirements": [
+      "Chromium browser installed (via uvx browser-use install)",
+      "Target website URL",
+      "Clear task instructions"
+    ],
+    "output": {
+      "type": "browser_result",
+      "format": "Screenshot/JSON/Text"
+    }
+  }
+}

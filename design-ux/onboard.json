@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "onboard",
+    "command": "/onboard",
+    "category": "design-ux",
+    "description": "Designs and improves onboarding flows, empty states, and first-run experiences to help users reach value quickly",
+    "features": [
+      "Creates effective onboarding flows",
+      "Designs engaging empty states",
+      "Improves first-run user experiences",
+      "Helps users reach value quickly",
+      "Reduces time to activation"
+    ],
+    "operational_parameters": {
+      "onboarding_type": {
+        "type": "string",
+        "description": "Type of onboarding (product, feature, etc.)"
+      },
+      "user_goals": {
+        "type": "array",
+        "description": "User goals to achieve during onboarding"
+      },
+      "activation_metrics": {
+        "type": "array",
+        "description": "Metrics to track for activation"
+      }
+    },
+    "usage_examples": [
+      "Design a product onboarding flow",
+      "Create engaging empty states for a dashboard",
+      "Improve first-run experience for a mobile app",
+      "Design a feature introduction tour"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/onboard",
+      "method": "POST"
+    },
+    "requirements": [
+      "Product or feature context",
+      "User persona information"
+    ],
+    "output": {
+      "type": "design",
+      "format": "Figma/Sketch/CSS/JS"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "overdrive",
+    "command": "/overdrive",
+    "category": "design-ux",
+    "description": "Pushes interfaces past conventional limits with technically ambitious implementations — shaders, spring physics, scroll-driven reveals, 60fps animations",
+    "features": [
+      "Implements advanced shader effects",
+      "Creates realistic spring physics animations",
+      "Designs scroll-driven reveals and parallax",
+      "Optimizes animations for 60fps performance",
+      "Delivers technically ambitious visual experiences"
+    ],
+    "operational_parameters": {
+      "effect_type": {
+        "type": "string",
+        "description": "Type of advanced effect to create"
+      },
+      "performance_target": {
+        "type": "string",
+        "description": "Performance target (60fps, etc.)"
+      },
+      "browser_compatibility": {
+        "type": "boolean",
+        "description": "Ensure cross-browser compatibility"
+      }
+    },
+    "usage_examples": [
+      "Create shader effects for a landing page",
+      "Implement spring physics for UI interactions",
+      "Design scroll-driven reveal animations",
+      "Optimize complex animations for 60fps"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/overdrive",
+      "method": "POST"
+    },
+    "requirements": [
+      "Modern browser support",
+      "Performance considerations for complex effects"
+    ],
+    "output": {
+      "type": "code",
+      "format": "JS/CSS/GLSL"
+    }
+  }
+}

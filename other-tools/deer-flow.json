@@ -1,0 +1,52 @@
+{
+  "skill": {
+    "name": "deer-flow",
+    "command": "/deer-flow",
+    "category": "other-tools",
+    "description": "字节跳动开源的Deep Research框架，用于深度研究、报告生成等任务",
+    "features": [
+      "深度研究和分析",
+      "报告生成和整理",
+      "信息收集和处理",
+      "数据可视化",
+      "研究成果展示"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (research, report, analyze)"
+      },
+      "topic": {
+        "type": "string",
+        "description": "研究主题"
+      },
+      "depth": {
+        "type": "number",
+        "description": "研究深度"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "输出格式"
+      }
+    },
+    "usage_examples": [
+      "进行深度行业研究",
+      "生成研究报告",
+      "分析市场趋势",
+      "整理研究数据"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/deer-flow",
+      "method": "POST"
+    },
+    "requirements": [
+      "研究主题",
+      "研究范围和深度"
+    ],
+    "output": {
+      "type": "research",
+      "format": "JSON/Report"
+    }
+  }
+}

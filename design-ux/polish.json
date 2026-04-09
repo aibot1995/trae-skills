@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "polish",
+    "command": "/polish",
+    "category": "design-ux",
+    "description": "Performs a final quality pass fixing alignment, spacing, consistency, and micro-detail issues before shipping",
+    "features": [
+      "Fixes alignment and spacing issues",
+      "Improves visual consistency",
+      "Refines micro-interactions and details",
+      "Polishes typography and visual hierarchy",
+      "Ensures production-ready quality"
+    ],
+    "operational_parameters": {
+      "polish_areas": {
+        "type": "array",
+        "description": "Areas to polish (alignment, spacing, etc.)"
+      },
+      "quality_target": {
+        "type": "string",
+        "description": "Quality target level"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "Format for the polished output"
+      }
+    },
+    "usage_examples": [
+      "Polish a landing page before launch",
+      "Fix alignment issues in a dashboard",
+      "Improve visual consistency in a component library",
+      "Refine micro-interactions for a mobile app"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/polish",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing design or interface",
+      "Quality standards or design guidelines"
+    ],
+    "output": {
+      "type": "code",
+      "format": "CSS/HTML/JS"
+    }
+  }
+}

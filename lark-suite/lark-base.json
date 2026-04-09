@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-base",
+    "command": "/lark-base",
+    "category": "lark-suite",
+    "description": "飞书多维表格：操作飞书多维表格，支持建表、字段管理、记录读写、视图配置、历史查询",
+    "features": [
+      "创建表格和字段",
+      "管理字段类型和属性",
+      "读写记录数据",
+      "配置视图和筛选",
+      "查询历史记录"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (create, read, write, manage)"
+      },
+      "base_id": {
+        "type": "string",
+        "description": "表格 ID"
+      },
+      "table_id": {
+        "type": "string",
+        "description": "数据表 ID"
+      },
+      "data": {
+        "type": "object",
+        "description": "数据内容"
+      }
+    },
+    "usage_examples": [
+      "创建新的多维表格",
+      "管理表格字段",
+      "读写表格记录",
+      "配置表格视图"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-base",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "多维表格访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "base",
+      "format": "JSON"
+    }
+  }
+}

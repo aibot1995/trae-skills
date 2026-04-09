@@ -1,0 +1,52 @@
+{
+  "skill": {
+    "name": "tencent-meeting-mcp",
+    "command": "/tencent-meeting-mcp",
+    "category": "other-tools",
+    "description": "在用户提及腾讯会议、视频会议、线上会议相关内容与操作时使用此技能",
+    "features": [
+      "腾讯会议管理",
+      "视频会议操作",
+      "线上会议相关功能",
+      "会议记录和管理",
+      "会议控制和设置"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (create, join, manage, record)"
+      },
+      "meeting_id": {
+        "type": "string",
+        "description": "会议 ID"
+      },
+      "meeting_details": {
+        "type": "object",
+        "description": "会议详情"
+      },
+      "control_action": {
+        "type": "string",
+        "description": "控制操作"
+      }
+    },
+    "usage_examples": [
+      "创建腾讯会议",
+      "加入会议",
+      "管理会议设置",
+      "记录会议内容"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/tencent-meeting-mcp",
+      "method": "POST"
+    },
+    "requirements": [
+      "腾讯会议账号",
+      "会议操作权限"
+    ],
+    "output": {
+      "type": "meeting",
+      "format": "JSON/Text"
+    }
+  }
+}

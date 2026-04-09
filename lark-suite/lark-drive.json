@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-drive",
+    "command": "/lark-drive",
+    "category": "lark-suite",
+    "description": "飞书云空间：管理云空间中的文件和文件夹，支持上传下载文件、创建文件夹、管理文档权限",
+    "features": [
+      "上传和下载文件",
+      "创建文件夹和目录结构",
+      "复制/移动/删除文件",
+      "查看文件元数据",
+      "管理文档权限"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (upload, download, create, move, delete)"
+      },
+      "file_path": {
+        "type": "string",
+        "description": "文件或文件夹路径"
+      },
+      "local_path": {
+        "type": "string",
+        "description": "本地文件路径"
+      },
+      "permissions": {
+        "type": "object",
+        "description": "权限设置"
+      }
+    },
+    "usage_examples": [
+      "上传文件到飞书云空间",
+      "下载文件到本地",
+      "创建文件夹结构",
+      "管理文档权限"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-drive",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "云空间访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "files",
+      "format": "JSON/File"
+    }
+  }
+}

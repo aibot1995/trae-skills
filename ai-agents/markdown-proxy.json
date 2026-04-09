@@ -1,0 +1,49 @@
+{
+  "skill": {
+    "name": "markdown-proxy",
+    "command": "/markdown-proxy",
+    "category": "ai-agents",
+    "description": "Fetch any URL as clean Markdown via proxy services, works with login-required pages like X/Twitter, WeChat 公众号, Feishu/Lark docs, Instagram, etc.",
+    "features": [
+      "Fetches web content as clean Markdown",
+      "Bypasses login walls for many sites",
+      "Supports X/Twitter posts",
+      "Supports WeChat 公众号 articles",
+      "Supports Feishu/Lark documents",
+      "Supports Instagram posts",
+      "Cleans and formats content"
+    ],
+    "operational_parameters": {
+      "url": {
+        "type": "string",
+        "description": "目标网址"
+      },
+      "proxy_service": {
+        "type": "string",
+        "description": "代理服务 (r.jina.ai, defuddle.md)"
+      },
+      "cleanup": {
+        "type": "boolean",
+        "description": "Clean up formatting"
+      }
+    },
+    "usage_examples": [
+      "Fetch a Twitter post as Markdown",
+      "Get a WeChat article as Markdown",
+      "Extract content from a Feishu document",
+      "Convert a webpage to clean Markdown"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/markdown-proxy",
+      "method": "POST"
+    },
+    "requirements": [
+      "Target URL to fetch"
+    ],
+    "output": {
+      "type": "markdown",
+      "format": "Markdown"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "categories": {
+    "design-ux": {
+      "name": "设计与 UI/UX 优化",
+      "count": 21,
+      "skills": [
+        "adapt",
+        "animate",
+        "arrange",
+        "audit",
+        "bolder",
+        "clarify",
+        "colorize",
+        "critique",
+        "delight",
+        "distill",
+        "extract",
+        "frontend-design",
+        "harden",
+        "normalize",
+        "onboard",
+        "optimize",
+        "overdrive",
+        "polish",
+        "quieter",
+        "ui-ux-pro-max-skill",
+        "teach-impeccable"
+      ]
+    },
+    "notes-docs": {
+      "name": "笔记与文档管理",
+      "count": 3,
+      "skills": [
+        "ima-note",
+        "youdaonote",
+        "wechat-formatter"
+      ]
+    },
+    "lark-suite": {
+      "name": "飞书/Lark 办公套件",
+      "count": 10,
+      "skills": [
+        "lark-shared",
+        "lark-doc",
+        "lark-sheets",
+        "lark-im",
+        "lark-calendar",
+        "lark-contact",
+        "lark-drive",
+        "lark-mail",
+        "lark-task",
+        "lark-base",
+        "lark-vc"
+      ]
+    },
+    "ai-agents": {
+      "name": "AI Agent 与自动化",
+      "count": 5,
+      "skills": [
+        "agency-agents",
+        "autoglm-browser-agent",
+        "browser-use",
+        "mem0",
+        "markdown-proxy"
+      ]
+    },
+    "code-quality": {
+      "name": "代码质量与测试",
+      "count": 2,
+      "skills": [
+        "bmad-method",
+        "gstack"
+      ]
+    },
+    "other-tools": {
+      "name": "其他工具",
+      "count": 3,
+      "skills": [
+        "deer-flow",
+        "skill-creator",
+        "tencent-meeting-mcp"
+      ]
+    }
+  },
+  "total_skills": 44,
+  "generated_date": "2026-04-09",
+  "description": "Trae IDE Skills 配置文件索引"
+}

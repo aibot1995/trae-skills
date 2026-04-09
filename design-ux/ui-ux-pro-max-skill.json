@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "ui-ux-pro-max-skill",
+    "command": "/ui-ux-pro-max-skill",
+    "category": "design-ux",
+    "description": "Provides advanced UI/UX design expertise and optimization for sophisticated design challenges",
+    "features": [
+      "Delivers expert UI/UX design recommendations",
+      "Provides advanced design optimization strategies",
+      "Offers sophisticated interface enhancements",
+      "Delivers professional design solutions",
+      "Addresses complex design challenges"
+    ],
+    "operational_parameters": {
+      "design_challenge": {
+        "type": "string",
+        "description": "Specific design challenge to address"
+      },
+      "expertise_area": {
+        "type": "string",
+        "description": "Area of design expertise needed"
+      },
+      "target_outcome": {
+        "type": "string",
+        "description": "Desired outcome for the design"
+      }
+    },
+    "usage_examples": [
+      "Get expert advice on a complex UI challenge",
+      "Optimize a sophisticated dashboard interface",
+      "Address advanced UX design problems",
+      "Get professional design recommendations"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/ui-ux-pro-max",
+      "method": "POST"
+    },
+    "requirements": [
+      "Detailed design challenge description",
+      "Existing design context"
+    ],
+    "output": {
+      "type": "recommendations",
+      "format": "JSON/HTML/Design specifications"
+    }
+  }
+}

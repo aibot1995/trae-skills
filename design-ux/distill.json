@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "distill",
+    "command": "/distill",
+    "category": "design-ux",
+    "description": "Strip designs to their essence by removing unnecessary complexity, creating simple, powerful, and clean interfaces",
+    "features": [
+      "Removes unnecessary design elements",
+      "Simplifies complex interfaces",
+      "Focuses on core functionality",
+      "Creates clean and minimal designs",
+      "Improves clarity and usability"
+    ],
+    "operational_parameters": {
+      "simplification_level": {
+        "type": "number",
+        "description": "Level of simplification to apply (1-10)"
+      },
+      "focus_areas": {
+        "type": "array",
+        "description": "Areas to focus on for simplification"
+      },
+      "preserve_functionality": {
+        "type": "boolean",
+        "description": "Ensure core functionality is preserved"
+      }
+    },
+    "usage_examples": [
+      "Simplify a cluttered dashboard interface",
+      "Streamline a complex checkout process",
+      "Reduce visual noise in a mobile app",
+      "Focus a landing page on core value proposition"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/distill",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing design to simplify",
+      "Understanding of core functionality"
+    ],
+    "output": {
+      "type": "design",
+      "format": "CSS/HTML/Design specifications"
+    }
+  }
+}

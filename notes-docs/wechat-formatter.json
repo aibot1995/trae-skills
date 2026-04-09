@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "wechat-formatter",
+    "command": "/wechat-formatter",
+    "category": "notes-docs",
+    "description": "微信公众号一键排版工具 for article formatting and styling with multiple theme options",
+    "features": [
+      "One-click article formatting",
+      "Multiple theme styles (简约白, 科技蓝, 温暖橙, 清新绿, 优雅紫)",
+      "HTML preview generation",
+      "Rich text styling",
+      "Paragraph beautification"
+    ],
+    "operational_parameters": {
+      "theme": {
+        "type": "string",
+        "description": "Theme style to use"
+      },
+      "content": {
+        "type": "string",
+        "description": "Article content to format"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "Output format (HTML, preview)"
+      }
+    },
+    "usage_examples": [
+      "Format a WeChat article with 科技蓝 theme",
+      "Generate HTML for a公众号 article",
+      "Preview formatted article before publishing",
+      "Apply 温暖橙 theme to existing content"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/wechat-formatter",
+      "method": "POST"
+    },
+    "requirements": [
+      "Article content to format",
+      "Theme selection"
+    ],
+    "output": {
+      "type": "formatted_content",
+      "format": "HTML/Preview"
+    }
+  }
+}

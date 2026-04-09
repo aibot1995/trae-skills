@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-mail",
+    "command": "/lark-mail",
+    "category": "lark-suite",
+    "description": "飞书邮箱：起草、撰写、发送、回复、转发、阅读和搜索邮件，管理草稿、文件夹、标签和附件",
+    "features": [
+      "起草和撰写邮件",
+      "发送、回复和转发邮件",
+      "阅读和搜索邮件",
+      "管理草稿和邮件文件夹",
+      "处理邮件附件"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (compose, send, read, search, manage)"
+      },
+      "email_id": {
+        "type": "string",
+        "description": "邮件 ID"
+      },
+      "email_details": {
+        "type": "object",
+        "description": "邮件详情"
+      },
+      "query": {
+        "type": "string",
+        "description": "搜索查询"
+      }
+    },
+    "usage_examples": [
+      "起草并发送邮件",
+      "搜索邮件",
+      "管理邮件文件夹",
+      "处理邮件附件"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-mail",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "邮箱访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "emails",
+      "format": "JSON/Text"
+    }
+  }
+}

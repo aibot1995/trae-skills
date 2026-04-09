@@ -1,0 +1,370 @@
+{
+  "skills": {
+    "design-ux": {
+      "category": "设计与 UI/UX 优化",
+      "skills": [
+        {
+          "name": "adapt",
+          "command": "/adapt",
+          "api_key": "个人 key",
+          "description": "响应式设计适配"
+        },
+        {
+          "name": "animate",
+          "command": "/animate",
+          "api_key": "个人 key",
+          "description": "动画和微交互"
+        },
+        {
+          "name": "arrange",
+          "command": "/arrange",
+          "api_key": "个人 key",
+          "description": "布局和视觉层次优化"
+        },
+        {
+          "name": "audit",
+          "command": "/audit",
+          "api_key": "个人 key",
+          "description": "技术质量检查"
+        },
+        {
+          "name": "bolder",
+          "command": "/bolder",
+          "api_key": "个人 key",
+          "description": "增强视觉冲击力"
+        },
+        {
+          "name": "clarify",
+          "command": "/clarify",
+          "api_key": "个人 key",
+          "description": "改进 UX 文案"
+        },
+        {
+          "name": "colorize",
+          "command": "/colorize",
+          "api_key": "个人 key",
+          "description": "添加色彩策略"
+        },
+        {
+          "name": "critique",
+          "command": "/critique",
+          "api_key": "个人 key",
+          "description": "UX 设计评估"
+        },
+        {
+          "name": "delight",
+          "command": "/delight",
+          "api_key": "个人 key",
+          "description": "添加愉悦交互"
+        },
+        {
+          "name": "distill",
+          "command": "/distill",
+          "api_key": "个人 key",
+          "description": "简化设计"
+        },
+        {
+          "name": "extract",
+          "command": "/extract",
+          "api_key": "个人 key",
+          "description": "提取设计系统"
+        },
+        {
+          "name": "frontend-design",
+          "command": "/frontend-design",
+          "api_key": "个人 key",
+          "description": "前端界面开发"
+        },
+        {
+          "name": "harden",
+          "command": "/harden",
+          "api_key": "个人 key",
+          "description": "增强健壮性"
+        },
+        {
+          "name": "normalize",
+          "command": "/normalize",
+          "api_key": "个人 key",
+          "description": "对齐设计规范"
+        },
+        {
+          "name": "onboard",
+          "command": "/onboard",
+          "api_key": "个人 key",
+          "description": "新手引导设计"
+        },
+        {
+          "name": "optimize",
+          "command": "/optimize",
+          "api_key": "个人 key",
+          "description": "性能优化"
+        },
+        {
+          "name": "overdrive",
+          "command": "/overdrive",
+          "api_key": "个人 key",
+          "description": "高级特效"
+        },
+        {
+          "name": "polish",
+          "command": "/polish",
+          "api_key": "个人 key",
+          "description": "最终打磨"
+        },
+        {
+          "name": "quieter",
+          "command": "/quieter",
+          "api_key": "个人 key",
+          "description": "降低视觉强度"
+        },
+        {
+          "name": "ui-ux-pro-max-skill",
+          "command": "/ui-ux-pro-max-skill",
+          "api_key": "个人 key",
+          "description": "高级 UI/UX 优化"
+        },
+        {
+          "name": "teach-impeccable",
+          "command": "/teach-impeccable",
+          "api_key": "个人 key",
+          "description": "设计上下文配置"
+        }
+      ]
+    },
+    "notes-docs": {
+      "category": "笔记与文档管理",
+      "skills": [
+        {
+          "name": "ima-note",
+          "command": "/ima-note",
+          "api_key": "个人 key",
+          "description": "IMA 个人笔记服务"
+        },
+        {
+          "name": "youdaonote",
+          "command": "/youdaonote",
+          "api_key": "个人 key",
+          "description": "有道云笔记"
+        },
+        {
+          "name": "wechat-formatter",
+          "command": "/wechat-formatter",
+          "api_key": "个人 key",
+          "description": "微信公众号排版"
+        }
+      ]
+    },
+    "lark-suite": {
+      "category": "飞书/Lark 办公套件",
+      "skills": [
+        {
+          "name": "lark-shared",
+          "command": "/lark-shared",
+          "api_key": "个人 key",
+          "description": "基础配置"
+        },
+        {
+          "name": "lark-approval",
+          "command": "/lark-approval",
+          "api_key": "个人 key",
+          "description": "审批管理"
+        },
+        {
+          "name": "lark-base",
+          "command": "/lark-base",
+          "api_key": "个人 key",
+          "description": "多维表格"
+        },
+        {
+          "name": "lark-calendar",
+          "command": "/lark-calendar",
+          "api_key": "个人 key",
+          "description": "日历管理"
+        },
+        {
+          "name": "lark-contact",
+          "command": "/lark-contact",
+          "api_key": "个人 key",
+          "description": "通讯录"
+        },
+        {
+          "name": "lark-doc",
+          "command": "/lark-doc",
+          "api_key": "个人 key",
+          "description": "云文档"
+        },
+        {
+          "name": "lark-drive",
+          "command": "/lark-drive",
+          "api_key": "个人 key",
+          "description": "云空间"
+        },
+        {
+          "name": "lark-event",
+          "command": "/lark-event",
+          "api_key": "个人 key",
+          "description": "事件订阅"
+        },
+        {
+          "name": "lark-im",
+          "command": "/lark-im",
+          "api_key": "个人 key",
+          "description": "即时通讯"
+        },
+        {
+          "name": "lark-mail",
+          "command": "/lark-mail",
+          "api_key": "个人 key",
+          "description": "邮箱管理"
+        },
+        {
+          "name": "lark-minutes",
+          "command": "/lark-minutes",
+          "api_key": "个人 key",
+          "description": "妙记"
+        },
+        {
+          "name": "lark-openapi-explorer",
+          "command": "/lark-openapi-explorer",
+          "api_key": "个人 key",
+          "description": "OpenAPI 探索"
+        },
+        {
+          "name": "lark-sheets",
+          "command": "/lark-sheets",
+          "api_key": "个人 key",
+          "description": "电子表格"
+        },
+        {
+          "name": "lark-skill-maker",
+          "command": "/lark-skill-maker",
+          "api_key": "个人 key",
+          "description": "自定义 Skill"
+        },
+        {
+          "name": "lark-task",
+          "command": "/lark-task",
+          "api_key": "个人 key",
+          "description": "任务管理"
+        },
+        {
+          "name": "lark-vc",
+          "command": "/lark-vc",
+          "api_key": "个人 key",
+          "description": "视频会议"
+        },
+        {
+          "name": "lark-whiteboard",
+          "command": "/lark-whiteboard",
+          "api_key": "个人 key",
+          "description": "画板"
+        },
+        {
+          "name": "lark-wiki",
+          "command": "/lark-wiki",
+          "api_key": "个人 key",
+          "description": "知识库"
+        },
+        {
+          "name": "lark-workflow-meeting-summary",
+          "command": "/lark-workflow-meeting-summary",
+          "api_key": "个人 key",
+          "description": "会议纪要工作流"
+        },
+        {
+          "name": "lark-workflow-standup-report",
+          "command": "/lark-workflow-standup-report",
+          "api_key": "个人 key",
+          "description": "日程摘要工作流"
+        }
+      ]
+    },
+    "ai-agents": {
+      "category": "AI Agent 与自动化",
+      "skills": [
+        {
+          "name": "agency-agents",
+          "command": "/agency-agents",
+          "api_key": "个人 key",
+          "description": "专业 AI Agent 集合"
+        },
+        {
+          "name": "autoglm-browser-agent",
+          "command": "/autoglm-browser-agent",
+          "api_key": "个人 key",
+          "description": "智能浏览器自动化"
+        },
+        {
+          "name": "browser-use",
+          "command": "/browser-use",
+          "api_key": "个人 key",
+          "description": "浏览器自动化"
+        },
+        {
+          "name": "markdown-proxy",
+          "command": "/markdown-proxy",
+          "api_key": "个人 key",
+          "description": "网页转 Markdown"
+        },
+        {
+          "name": "mem0",
+          "command": "/mem0",
+          "api_key": "个人 key",
+          "description": "持久化记忆平台"
+        },
+        {
+          "name": "mem0-codex",
+          "command": "/mem0-codex",
+          "api_key": "个人 key",
+          "description": "记忆集成"
+        },
+        {
+          "name": "self-improvement",
+          "command": "/self-improvement",
+          "api_key": "个人 key",
+          "description": "持续改进"
+        }
+      ]
+    },
+    "code-quality": {
+      "category": "代码质量与测试",
+      "skills": [
+        {
+          "name": "bmad-method",
+          "command": "/bmad-method",
+          "api_key": "个人 key",
+          "description": "BMAD 质量框架"
+        },
+        {
+          "name": "gstack",
+          "command": "/gstack",
+          "api_key": "个人 key",
+          "description": "无头浏览器测试"
+        }
+      ]
+    },
+    "other-tools": {
+      "category": "其他工具",
+      "skills": [
+        {
+          "name": "deer-flow",
+          "command": "/deer-flow",
+          "api_key": "个人 key",
+          "description": "深度研究框架"
+        },
+        {
+          "name": "skill-creator",
+          "command": "/skill-creator",
+          "api_key": "个人 key",
+          "description": "创建自定义 Skill"
+        },
+        {
+          "name": "tencent-meeting-mcp",
+          "command": "/tencent-meeting-mcp",
+          "api_key": "个人 key",
+          "description": "腾讯会议集成"
+        }
+      ]
+    }
+  }
+}

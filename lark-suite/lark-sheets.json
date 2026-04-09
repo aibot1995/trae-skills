@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-sheets",
+    "command": "/lark-sheets",
+    "category": "lark-suite",
+    "description": "飞书电子表格：创建和操作电子表格，支持创建表格、读写单元格、追加行数据、导出表格文件",
+    "features": [
+      "创建电子表格并写入表头和数据",
+      "读取和写入单元格数据",
+      "追加行数据到现有表格",
+      "在已知电子表格中查找单元格内容",
+      "导出表格文件"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (create, read, write, append, export)"
+      },
+      "sheet_id": {
+        "type": "string",
+        "description": "表格 ID"
+      },
+      "range": {
+        "type": "string",
+        "description": "单元格范围"
+      },
+      "data": {
+        "type": "array",
+        "description": "数据内容"
+      }
+    },
+    "usage_examples": [
+      "创建新的电子表格并写入数据",
+      "读取表格中的数据",
+      "向表格追加新行数据",
+      "导出表格为 Excel 文件"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-sheets",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "表格操作权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "spreadsheet",
+      "format": "JSON/Excel"
+    }
+  }
+}

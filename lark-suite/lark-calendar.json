@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "lark-calendar",
+    "command": "/lark-calendar",
+    "category": "lark-suite",
+    "description": "飞书日历：提供日历与日程（会议）的全面管理能力，支持查看/搜索日程、创建/更新日程、管理参会人",
+    "features": [
+      "查看/搜索日程和会议",
+      "创建/更新日程",
+      "管理参会人",
+      "查询忙闲状态",
+      "推荐空闲时段"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (view, create, update, search, freebusy)"
+      },
+      "event_id": {
+        "type": "string",
+        "description": "日程 ID"
+      },
+      "event_details": {
+        "type": "object",
+        "description": "日程详情"
+      },
+      "time_range": {
+        "type": "object",
+        "description": "时间范围"
+      }
+    },
+    "usage_examples": [
+      "查看今日日程",
+      "创建新的会议日程",
+      "查询参会人的忙闲状态",
+      "获取空闲时段推荐"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-calendar",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书账号",
+      "日历访问权限",
+      "飞书 CLI 已配置"
+    ],
+    "output": {
+      "type": "calendar",
+      "format": "JSON/Text"
+    }
+  }
+}

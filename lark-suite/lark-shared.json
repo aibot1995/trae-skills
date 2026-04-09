@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "lark-shared",
+    "command": "/lark-shared",
+    "category": "lark-suite",
+    "description": "飞书/Lark CLI 共享基础：应用配置初始化、认证登录、身份切换、权限与 scope 管理",
+    "features": [
+      "应用配置初始化 (lark-cli config init)",
+      "认证登录 (lark-cli auth login)",
+      "身份切换 (--as user/bot)",
+      "权限与 scope 管理",
+      "Permission denied 错误处理"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (init, login, config)"
+      },
+      "scope": {
+        "type": "array",
+        "description": "所需权限范围"
+      },
+      "identity": {
+        "type": "string",
+        "description": "身份类型 (user, bot)"
+      }
+    },
+    "usage_examples": [
+      "初始化飞书 CLI 配置",
+      "登录飞书账号获取授权",
+      "切换到 bot 身份执行操作",
+      "配置所需的权限 scope"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/lark-shared",
+      "method": "POST"
+    },
+    "requirements": [
+      "飞书开发者账号",
+      "应用凭证 (App ID, App Secret)"
+    ],
+    "output": {
+      "type": "configuration",
+      "format": "JSON/Config"
+    }
+  }
+}

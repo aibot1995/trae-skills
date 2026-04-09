@@ -1,0 +1,53 @@
+{
+  "skill": {
+    "name": "youdaonote",
+    "command": "/youdaonote",
+    "category": "notes-docs",
+    "description": "有道云笔记 (YoudaoNote) integration skill for web clipping, note creation, searching, and content management",
+    "features": [
+      "Web clipping from any webpage",
+      "Creates new notes with rich content",
+      "Searches notes by keywords",
+      "Lists note directories and structure",
+      "Reads note content and metadata"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "Action to perform (clip, create, search, list, read)"
+      },
+      "url": {
+        "type": "string",
+        "description": "URL for web clipping"
+      },
+      "content": {
+        "type": "string",
+        "description": "Content for note creation"
+      },
+      "query": {
+        "type": "string",
+        "description": "Search query"
+      }
+    },
+    "usage_examples": [
+      "Clip a webpage to YoudaoNote",
+      "Create a new note with meeting notes",
+      "Search for notes about 'JavaScript'",
+      "List all notebooks and notes"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/youdaonote",
+      "method": "POST"
+    },
+    "requirements": [
+      "YoudaoNote account",
+      "API access configured",
+      "Web clipping extension (for clipping)"
+    ],
+    "output": {
+      "type": "notes",
+      "format": "JSON/Text"
+    }
+  }
+}

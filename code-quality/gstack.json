@@ -1,0 +1,55 @@
+{
+  "skill": {
+    "name": "gstack",
+    "command": "/gstack",
+    "category": "code-quality",
+    "description": "Fast headless browser for QA testing and site dogfooding, with navigation, element interaction, state verification, and responsive testing",
+    "features": [
+      "Navigate any URL and interact with elements",
+      "Verify page state and content",
+      "Diff before/after actions",
+      "Take annotated screenshots",
+      "Check responsive layouts",
+      "Test forms and file uploads",
+      "Handle dialogs and modals",
+      "Assert element states"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (navigate, click, fill, verify, screenshot)"
+      },
+      "url": {
+        "type": "string",
+        "description": "目标网址"
+      },
+      "selectors": {
+        "type": "object",
+        "description": "元素选择器"
+      },
+      "expected_state": {
+        "type": "object",
+        "description": "预期状态"
+      }
+    },
+    "usage_examples": [
+      "Test a web feature end-to-end",
+      "Verify a deployment",
+      "Check responsive layouts",
+      "File a bug with evidence"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/gstack",
+      "method": "POST"
+    },
+    "requirements": [
+      "Target website URL",
+      "Test scenario details"
+    ],
+    "output": {
+      "type": "test_result",
+      "format": "Screenshot/JSON/Text"
+    }
+  }
+}

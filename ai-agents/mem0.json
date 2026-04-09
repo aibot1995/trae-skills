@@ -1,0 +1,52 @@
+{
+  "skill": {
+    "name": "mem0",
+    "command": "/mem0",
+    "category": "ai-agents",
+    "description": "Integrate Mem0 Platform into AI applications for persistent memory, personalization, and semantic search",
+    "features": [
+      "Persistent memory storage",
+      "Personalization based on user history",
+      "Semantic search across memories",
+      "Framework integrations (LangChain, CrewAI, Vercel AI SDK, etc.)",
+      "Python and TypeScript SDKs"
+    ],
+    "operational_parameters": {
+      "action": {
+        "type": "string",
+        "description": "操作类型 (add, search, get, configure)"
+      },
+      "memory": {
+        "type": "object",
+        "description": "Memory content to add"
+      },
+      "query": {
+        "type": "string",
+        "description": "Search query"
+      },
+      "framework": {
+        "type": "string",
+        "description": "Framework to integrate with"
+      }
+    },
+    "usage_examples": [
+      "Add memory about user preferences",
+      "Search for relevant memories",
+      "Integrate with LangChain",
+      "Configure memory settings"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/mem0",
+      "method": "POST"
+    },
+    "requirements": [
+      "Mem0 account",
+      "Framework integration context"
+    ],
+    "output": {
+      "type": "memory",
+      "format": "JSON"
+    }
+  }
+}

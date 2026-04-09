@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "quieter",
+    "command": "/quieter",
+    "category": "design-ux",
+    "description": "Tones down visually aggressive or overstimulating designs, reducing intensity while preserving quality",
+    "features": [
+      "Reduces visual intensity and aggression",
+      "Creates calmer, more refined aesthetics",
+      "Balances visual elements for harmony",
+      "Preserves quality while reducing stimulation",
+      "Creates more professional and sophisticated designs"
+    ],
+    "operational_parameters": {
+      "reduction_level": {
+        "type": "number",
+        "description": "Level of visual reduction to apply (1-10)"
+      },
+      "preserve_elements": {
+        "type": "array",
+        "description": "Elements to preserve during reduction"
+      },
+      "target_aesthetic": {
+        "type": "string",
+        "description": "Desired aesthetic after reduction"
+      }
+    },
+    "usage_examples": [
+      "Tone down an overly aggressive landing page",
+      "Create a calmer dashboard interface",
+      "Refine a design that feels overwhelming",
+      "Make a brand's visual identity more sophisticated"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/quieter",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing design to tone down",
+      "Brand guidelines (if applicable)"
+    ],
+    "output": {
+      "type": "design",
+      "format": "CSS/HTML/Design specifications"
+    }
+  }
+}

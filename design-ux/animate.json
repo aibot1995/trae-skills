@@ -1,0 +1,52 @@
+{
+  "skill": {
+    "name": "animate",
+    "command": "/animate",
+    "category": "design-ux",
+    "description": "Enhance features with purposeful animations, micro-interactions, and motion effects that improve usability and delight",
+    "features": [
+      "Creates smooth transitions and animations",
+      "Implements micro-interactions for user feedback",
+      "Adds motion effects to improve user experience",
+      "Optimizes animations for performance",
+      "Creates consistent animation systems"
+    ],
+    "operational_parameters": {
+      "animation_type": {
+        "type": "string",
+        "description": "Type of animation to create (transition, micro-interaction, etc.)"
+      },
+      "duration": {
+        "type": "number",
+        "description": "Animation duration in milliseconds"
+      },
+      "easing": {
+        "type": "string",
+        "description": "Easing function for animation"
+      },
+      "trigger": {
+        "type": "string",
+        "description": "Event that triggers the animation"
+      }
+    },
+    "usage_examples": [
+      "Add hover effects to buttons",
+      "Create smooth page transitions",
+      "Implement loading animations",
+      "Add micro-interactions for form validation"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/animate",
+      "method": "POST"
+    },
+    "requirements": [
+      "CSS animations or JavaScript animation library",
+      "Performance considerations for animations"
+    ],
+    "output": {
+      "type": "code",
+      "format": "CSS/JS"
+    }
+  }
+}

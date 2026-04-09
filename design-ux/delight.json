@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "delight",
+    "command": "/delight",
+    "category": "design-ux",
+    "description": "Add moments of joy, personality, and unexpected touches that make interfaces memorable and enjoyable to use",
+    "features": [
+      "Adds delightful micro-interactions",
+      "Creates moments of joy and surprise",
+      "Injects personality into interfaces",
+      "Designs memorable user experiences",
+      "Balances delight with functionality"
+    ],
+    "operational_parameters": {
+      "delight_type": {
+        "type": "string",
+        "description": "Type of delightful elements to add"
+      },
+      "personality": {
+        "type": "string",
+        "description": "Desired personality for the interface"
+      },
+      "context": {
+        "type": "string",
+        "description": "Context where delight will be applied"
+      }
+    },
+    "usage_examples": [
+      "Add delightful animations to a mobile app",
+      "Create memorable onboarding experiences",
+      "Inject personality into a brand's digital presence",
+      "Design surprising micro-interactions for user feedback"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/delight",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing interface or component",
+      "Brand personality guidelines (if applicable)"
+    ],
+    "output": {
+      "type": "design",
+      "format": "CSS/JS/Design specifications"
+    }
+  }
+}

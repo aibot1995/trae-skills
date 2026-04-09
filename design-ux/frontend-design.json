@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "frontend-design",
+    "command": "/frontend-design",
+    "category": "design-ux",
+    "description": "Create distinctive, production-grade frontend interfaces with high design quality and avoid generic AI aesthetics",
+    "features": [
+      "Creates production-ready frontend interfaces",
+      "Generates high-quality design code",
+      "Avoids generic AI aesthetics",
+      "Supports modern frontend frameworks",
+      "Delivers creative and polished implementations"
+    ],
+    "operational_parameters": {
+      "framework": {
+        "type": "string",
+        "description": "Frontend framework to use (React, Vue, etc.)"
+      },
+      "design_style": {
+        "type": "string",
+        "description": "Desired design style and aesthetic"
+      },
+      "features": {
+        "type": "array",
+        "description": "Specific features to include"
+      }
+    },
+    "usage_examples": [
+      "Create a landing page with modern design",
+      "Build a dashboard interface with React",
+      "Design a product page with Vue",
+      "Create a responsive web application"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/frontend-design",
+      "method": "POST"
+    },
+    "requirements": [
+      "Project requirements and specifications",
+      "Design references or inspiration"
+    ],
+    "output": {
+      "type": "code",
+      "format": "HTML/CSS/JS/Framework-specific"
+    }
+  }
+}

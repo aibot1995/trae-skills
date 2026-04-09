@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "arrange",
+    "command": "/arrange",
+    "category": "design-ux",
+    "description": "Improve layout, spacing, and visual rhythm to fix monotonous grids, inconsistent spacing, and weak visual hierarchy",
+    "features": [
+      "Optimizes layout structure and composition",
+      "Improves spacing and visual rhythm",
+      "Enhances visual hierarchy and information architecture",
+      "Fixes alignment and grid systems",
+      "Creates balanced and harmonious layouts"
+    ],
+    "operational_parameters": {
+      "layout_type": {
+        "type": "string",
+        "description": "Type of layout to optimize (grid, card, etc.)"
+      },
+      "spacing_system": {
+        "type": "object",
+        "description": "Define spacing system and units"
+      },
+      "visual_hierarchy": {
+        "type": "boolean",
+        "description": "Enhance visual hierarchy"
+      }
+    },
+    "usage_examples": [
+      "Fix spacing issues in a dashboard",
+      "Improve visual hierarchy in a landing page",
+      "Optimize grid layout for a product catalog",
+      "Enhance alignment and composition in a form"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/arrange",
+      "method": "POST"
+    },
+    "requirements": [
+      "Design system or spacing tokens",
+      "Grid system or layout framework"
+    ],
+    "output": {
+      "type": "code",
+      "format": "CSS/HTML"
+    }
+  }
+}

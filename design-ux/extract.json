@@ -1,0 +1,48 @@
+{
+  "skill": {
+    "name": "extract",
+    "command": "/extract",
+    "category": "design-ux",
+    "description": "Extract and consolidate reusable components, design tokens, and patterns into your design system for systematic reuse",
+    "features": [
+      "Identifies reusable UI components",
+      "Extracts design tokens and variables",
+      "Creates consistent design patterns",
+      "Builds or enriches design systems",
+      "Promotes systematic reuse across projects"
+    ],
+    "operational_parameters": {
+      "extraction_type": {
+        "type": "string",
+        "description": "Type of elements to extract (components, tokens, patterns)"
+      },
+      "design_system": {
+        "type": "object",
+        "description": "Target design system configuration"
+      },
+      "output_format": {
+        "type": "string",
+        "description": "Format for extracted assets"
+      }
+    },
+    "usage_examples": [
+      "Extract reusable components from a design",
+      "Create design tokens from existing styles",
+      "Identify and document design patterns",
+      "Build a component library from a project"
+    ],
+    "api_config": {
+      "api_key": "个人 key",
+      "endpoint": "https://trae-api-cn.mchost.guru/api/skills/extract",
+      "method": "POST"
+    },
+    "requirements": [
+      "Existing design or codebase",
+      "Design system structure (if applicable)"
+    ],
+    "output": {
+      "type": "design_system",
+      "format": "JSON/TS/CSS"
+    }
+  }
+}
